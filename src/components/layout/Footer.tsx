@@ -45,7 +45,7 @@ export const Footer = () => {
                 </div>
 
                 <div className="mt-20 pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8 text-[10px] text-text-secondary font-m-black uppercase tracking-[0.4em] opacity-40">
-                    <p>© 2026 PRISME SALES LTD. TODOS OS DIREITOS RESERVADOS.</p>
+                    <p>© 2026 LIMA CONSULTORIA. TODOS OS DIREITOS RESERVADOS.</p>
                 </div>
             </div>
         </footer>
